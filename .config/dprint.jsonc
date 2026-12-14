@@ -5,8 +5,8 @@
     ],
   },
   "plugins": [
-    "npm:@dprint/json@0.28.2",
-    "npm:@dprint/toml@0.11.2",
+    "npm:@dprint/json@0.28.3",
+    "npm:@dprint/toml@0.11.3",
     "npm:dprint-plugin-yaml@0.6.0",
     "https://plugins.dprint.dev/scop/shebang-0.0.1.wasm",
   ],
