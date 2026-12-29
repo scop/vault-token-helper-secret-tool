@@ -8,6 +8,7 @@ insert_final_newline = true
 [vault-token-helper-secret-tool]
 indent_size = 8
 indent_style = tab
+shellcheck.enable = check-extra-masked-returns,check-set-e-suppressed,check-unassigned-uppercase,deprecate-which
 # shfmt
 shell_variant = posix
 simplify = true

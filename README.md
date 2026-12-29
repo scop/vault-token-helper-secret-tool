@@ -1,8 +1,8 @@
 # vault-token-helper-secret-tool
 
-A [HashiCorp Vault](https://www.vaultproject.io/) [token helper](https://www.vaultproject.io/docs/commands/token-helper) in a
+A [HashiCorp Vault](https://developer.hashicorp.com/vault) [token helper](https://developer.hashicorp.com/vault/docs/commands/token-helper) in a
 few lines of POSIX shell code, using
-[libsecret's](https://wiki.gnome.org/Projects/Libsecret)
+[libsecret's](https://gnome.pages.gitlab.gnome.org/libsecret/)
 `secret-tool`.
 
 ## Usage
